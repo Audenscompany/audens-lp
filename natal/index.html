@@ -371,10 +371,15 @@ body{background:radial-gradient(80% 50% at 50% 0%,rgba(200,16,46,.18),transparen
 .sleigh .ant{stroke-width:2.2}
 .sleigh .rein{stroke-width:1.6}
 .trail{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
-.giftfall{position:absolute;top:0;left:0;width:54px;z-index:4;pointer-events:none;opacity:0;will-change:transform,opacity;filter:drop-shadow(0 6px 10px rgba(0,0,0,.45))}
+.giftfall{position:absolute;top:0;left:0;width:70px;z-index:4;pointer-events:none;opacity:0;will-change:transform,opacity;filter:drop-shadow(0 6px 10px rgba(0,0,0,.45))}
 .giftfall svg{width:100%;height:auto;display:block}
+.gtag{position:absolute;left:50%;top:60%;width:46%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:24%;background:#fff;display:grid;place-items:center;overflow:hidden;box-shadow:0 2px 6px rgba(0,0,0,.35);border:2px solid #f5c04a}
+.gtag img{width:82%;height:82%;object-fit:contain;display:block}
+.gtag.ass{background:linear-gradient(145deg,#5b21b6,#3b0f78)}
+.gtag.fin{background:#0f0b1d}
+.gtag.fin img{width:100%;height:100%;object-fit:cover}
 #snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40}
-@media (max-width:900px){.hero{padding-top:110px}.moon{width:96px;height:96px;top:14px;right:6%}.sleigh{width:300px}.giftfall{width:40px}}
+@media (max-width:900px){.hero{padding-top:110px}.moon{width:96px;height:96px;top:14px;right:6%}.sleigh{width:300px}.giftfall{width:50px}}
 @media (prefers-reduced-motion:reduce){.sleigh{transform:translate(calc(100vw - 600px),40px)!important}.trail,.giftfall,#snow{display:none}}
 </style>
 </head>
@@ -444,7 +449,7 @@ body{background:radial-gradient(80% 50% at 50% 0%,rgba(200,16,46,.18),transparen
       <circle cx="157" cy="9" r="4"/>
       <path class="leg" d="M108 30 C96 26 88 32 80 44"/>
     </g></g></svg></div>
-  <div class="giftfall" id="giftFall" aria-hidden="true"><svg viewBox="0 0 64 70" xmlns="http://www.w3.org/2000/svg">
+  <div class="giftfall" data-g="0" aria-hidden="true"><svg viewBox="0 0 64 70" xmlns="http://www.w3.org/2000/svg">
   <defs><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2283d"/><stop offset="1" stop-color="#9e0f22"/></linearGradient>
   <linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffe08a"/><stop offset=".5" stop-color="#f5c04a"/><stop offset="1" stop-color="#c8901f"/></linearGradient></defs>
   <rect x="8" y="28" width="48" height="38" rx="4" fill="url(#gb)"/>
@@ -452,7 +457,25 @@ body{background:radial-gradient(80% 50% at 50% 0%,rgba(200,16,46,.18),transparen
   <rect x="28" y="18" width="8" height="48" fill="url(#gr)"/>
   <path d="M32 18 C26 6 12 6 14 14 C15 19 26 18 32 18 Z M32 18 C38 6 52 6 50 14 C49 19 38 18 32 18 Z" fill="url(#gr)"/>
   <rect x="8" y="28" width="48" height="5" fill="rgba(0,0,0,.18)"/>
-</svg></div>
+</svg><span class="gtag ass"><img src="/images/logo-mark.webp" alt=""></span></div>
+  <div class="giftfall" data-g="1" aria-hidden="true"><svg viewBox="0 0 64 70" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2283d"/><stop offset="1" stop-color="#9e0f22"/></linearGradient>
+  <linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffe08a"/><stop offset=".5" stop-color="#f5c04a"/><stop offset="1" stop-color="#c8901f"/></linearGradient></defs>
+  <rect x="8" y="28" width="48" height="38" rx="4" fill="url(#gb)"/>
+  <rect x="4" y="18" width="56" height="13" rx="3" fill="#ef3549"/>
+  <rect x="28" y="18" width="8" height="48" fill="url(#gr)"/>
+  <path d="M32 18 C26 6 12 6 14 14 C15 19 26 18 32 18 Z M32 18 C38 6 52 6 50 14 C49 19 38 18 32 18 Z" fill="url(#gr)"/>
+  <rect x="8" y="28" width="48" height="5" fill="rgba(0,0,0,.18)"/>
+</svg><span class="gtag fin"><img src="finance.webp" alt=""></span></div>
+  <div class="giftfall" data-g="2" aria-hidden="true"><svg viewBox="0 0 64 70" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2283d"/><stop offset="1" stop-color="#9e0f22"/></linearGradient>
+  <linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffe08a"/><stop offset=".5" stop-color="#f5c04a"/><stop offset="1" stop-color="#c8901f"/></linearGradient></defs>
+  <rect x="8" y="28" width="48" height="38" rx="4" fill="url(#gb)"/>
+  <rect x="4" y="18" width="56" height="13" rx="3" fill="#ef3549"/>
+  <rect x="28" y="18" width="8" height="48" fill="url(#gr)"/>
+  <path d="M32 18 C26 6 12 6 14 14 C15 19 26 18 32 18 Z M32 18 C38 6 52 6 50 14 C49 19 38 18 32 18 Z" fill="url(#gr)"/>
+  <rect x="8" y="28" width="48" height="5" fill="rgba(0,0,0,.18)"/>
+</svg><span class="gtag food"><img src="audensfood.svg" alt=""></span></div>
   <div class="wrap">
     <div class="hero-top">
       <img class="logo" src="/images/logo-full.webp" alt="Audens Company">
@@ -885,11 +908,11 @@ function cleanInsta(v){v=String(v||'').trim().replace(/^(https?:\/\/)?(www\.)?in
 /* ===== trenó do Papai Noel cruzando o céu, rastro dourado e presente caindo ===== */
 (function(){
   var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches; if(RM)return;
-  var hero=document.getElementById('topo'),sl=document.getElementById('sleigh'),gf=document.getElementById('giftFall'),cv=document.getElementById('trail');
+  var hero=document.getElementById('topo'),sl=document.getElementById('sleigh'),GF=[].slice.call(document.querySelectorAll('.giftfall')),cv=document.getElementById('trail');
   if(!hero||!sl||!cv)return;var cx=cv.getContext('2d'),dpr=Math.min(window.devicePixelRatio||1,2),W,H;
   function size(){W=hero.clientWidth;H=hero.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);}
   size();addEventListener('resize',size);
-  var P=[],CROSS=10500,GAP=2200,start=performance.now()-CROSS*.12,gift=null,dropped=false;
+  var P=[],CROSS=11500,GAP=2000,start=performance.now()-CROSS*.08,G=[null,null,null],dropped=[false,false,false],DROP=[.84,.6,.36];
   function sw(){return sl.offsetWidth;}
   function loop(t){
     var w=sw(),cyc=CROSS+GAP,k=((t-start)%cyc)/CROSS, mob=innerWidth<=900;
@@ -900,17 +923,17 @@ function cleanInsta(v){v=String(v||'').trim().replace(/^(https?:\/\/)?(www\.)?in
       // rastro sai de trás do trenó
       var tx=X+w*.97, ty=Y+w*.16;
       for(var n=0;n<2;n++)P.push({x:tx+(Math.random()-.5)*8,y:ty+(Math.random()-.5)*8,vx:.6+Math.random()*.8,vy:.15+Math.random()*.4,life:1,r:Math.random()*1.8+.6});
-      if(!dropped&&X+w*.8<W*.55){dropped=true;gift={x:X+w*.8,y:Y+w*.06,y0:Y+w*.06,vx:-1.4,vy:-1.2,rot:0,vr:-1.1,op:1,t:0};}
-    } else { sl.style.transform='translate(-9999px,0)'; dropped=false; }
+      for(var d=0;d<3;d++){ if(!dropped[d]&&X+w*.8<W*DROP[d]){dropped[d]=true;G[d]={x:X+w*.78,y:Y+w*.05,y0:Y+w*.05,vx:-1.2-Math.random()*.5,vy:-1.3,rot:0,vr:(d%2?1:-1)*(.8+Math.random()*.6),op:1,t:0};} }
+    } else { sl.style.transform='translate(-9999px,0)'; dropped=[false,false,false]; }
     cx.clearRect(0,0,W,H);
     for(var i=P.length-1;i>=0;i--){var p=P[i];p.x+=p.vx;p.y+=p.vy;p.life-=.014;if(p.life<=0){P.splice(i,1);continue;}
       cx.globalAlpha=p.life*.9;cx.fillStyle=p.life>.6?'#fff3c4':'#f5c04a';cx.beginPath();cx.arc(p.x,p.y,p.r*p.life+.3,0,6.283);cx.fill();}
     cx.globalAlpha=1;
-    if(gift&&gf){var g=gift;g.t++;g.vy=Math.min(g.vy+.06,2.6);g.x+=g.vx+Math.sin(g.t*.05)*.6;g.y+=g.vy;g.rot+=g.vr*(.6+Math.sin(g.t*.04)*.4);
-      if(g.t%2===0)P.push({x:g.x+20,y:g.y+10,vx:(Math.random()-.5)*.5,vy:-.2,life:.8,r:1.2});
-      var stop=g.y0+(mob?110:170); if(g.y>stop)g.op-=.035;
-      gf.style.opacity=Math.max(0,g.op);gf.style.transform='translate('+g.x.toFixed(1)+'px,'+g.y.toFixed(1)+'px) rotate('+g.rot.toFixed(1)+'deg)';
-      if(g.op<=0){gift=null;gf.style.opacity=0;}}
+    for(var q=0;q<3;q++){var g=G[q],el=GF[q];if(!g||!el)continue;g.t++;g.vy=Math.min(g.vy+.055,2.4);g.x+=g.vx+Math.sin(g.t*.05+q)*.6;g.y+=g.vy;g.rot+=g.vr*(.5+Math.sin(g.t*.04)*.3);
+      if(g.t%2===0)P.push({x:g.x+el.offsetWidth*.5,y:g.y+8,vx:(Math.random()-.5)*.5,vy:-.2,life:.8,r:1.2});
+      var stop=g.y0+(mob?130:200); if(g.y>stop)g.op-=.03;
+      el.style.opacity=Math.max(0,Math.min(1,g.op));el.style.transform='translate('+g.x.toFixed(1)+'px,'+g.y.toFixed(1)+'px) rotate('+g.rot.toFixed(1)+'deg)';
+      if(g.op<=0){G[q]=null;el.style.opacity=0;}}
     requestAnimationFrame(loop);}
   requestAnimationFrame(loop);
 })();
