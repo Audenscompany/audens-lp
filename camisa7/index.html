@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Camisa 7 Burguer × Audens</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Rubik:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F6F1E6,#121110);--bg2:light-dark(#FFFCF5,#1C1A17);--ink:light-dark(#171411,#F4EEE2);--mut:light-dark(#6B6258,#B8AEA1);--line:light-dark(#E6DCCB,#322D27);--gold:#F0B323;--acc:light-dark(#8F6200,#F0B323);--accbg:light-dark(#FFEFC2,#3A2E0B);--dark:#141210;--bad:light-dark(#B4231F,#FF8A80)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Rubik',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.05;text-wrap:balance}
+h2{font-family:'Oswald',Arial,sans-serif;font-size:clamp(34px,5.2vw,56px);font-weight:700;text-align:center;text-transform:uppercase;letter-spacing:.01em}
+h3{font-family:'Oswald',Arial,sans-serif;text-transform:uppercase;letter-spacing:.02em;font-weight:600}
+.band{padding:clamp(56px,8vw,112px) max(5vw,16px)}.wrap{max-width:1040px;margin:0 auto}
+.alt{background:var(--bg2)}
+.tag{display:table;margin:0 auto 18px;background:var(--accbg);color:var(--acc);font-weight:700;font-size:13px;letter-spacing:.08em;padding:6px 14px;border-radius:99px}
+.sub{color:var(--mut);text-align:center;max-width:640px;margin:16px auto 0;font-size:17px}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+.stripe{position:absolute;left:0;right:0;bottom:0;height:10px;background:repeating-linear-gradient(90deg,var(--gold) 0 26px,#141210 26px 52px)}
+
+/* hero */
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:40px 16px 80px;background:#141210;color:#F4EEE2;position:relative;overflow:hidden}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.22}
+.hero>div{position:relative}
+.hero img.logo{width:150px;height:150px;border-radius:50%;border:4px solid var(--gold);box-shadow:0 18px 40px -12px rgba(0,0,0,.6);animation:spin 1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes spin{from{opacity:0;transform:rotate(-30deg) scale(.6)}}
+.hero .who{margin-top:18px;font-weight:700;font-size:14px;letter-spacing:.1em;color:var(--gold)}
+.big{font-family:'Oswald',Arial,sans-serif;font-size:clamp(110px,22vw,240px);font-weight:700;line-height:.95;color:#F4EEE2;margin-top:10px}
+.big span{color:var(--gold)}
+.hero .lbl{font-size:clamp(20px,2.6vw,28px);font-weight:700;max-width:640px;margin:8px auto 0}
+.hero .ctx{color:#CFC6B8;margin-top:12px}
+.scroll-cue{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);font-size:13px;color:#B8AEA1;display:flex;flex-direction:column;align-items:center;gap:8px}
+.mouse{width:22px;height:34px;border:2px solid #B8AEA1;border-radius:12px;position:relative}.mouse::after{content:"";position:absolute;left:50%;top:6px;width:4px;height:7px;margin-left:-2px;border-radius:2px;background:var(--gold);animation:wheel 1.6s infinite}
+@keyframes wheel{to{transform:translateY(10px);opacity:0}}
+
+/* start */
+.quote{max-width:640px;margin:40px auto 0;background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:28px 30px;box-shadow:0 20px 40px -28px rgba(0,0,0,.35);position:relative}
+.quote::before{content:"“";position:absolute;top:-34px;left:22px;font-size:84px;font-weight:800;color:var(--gold);line-height:1}
+.quote p{margin:0;font-size:19px;font-weight:700}.quote small{display:block;margin-top:10px;color:var(--mut)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:740px;margin:28px auto 0}
+.pt{display:flex;gap:12px;align-items:flex-start;background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:16px 18px;font-weight:600;font-size:15px}
+.pt b{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--accbg);color:var(--acc);font-size:13px}
+@media(max-width:600px){.grid2{grid-template-columns:1fr}}
+
+/* products */
+.prods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:44px}
+.pr{background:var(--bg2);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.pr img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.pr div{padding:14px 16px 16px}.pr h3{font-size:17px;line-height:1.2}.pr p{margin:4px 0 0;color:var(--mut);font-size:14px}
+.pr .ok{color:light-dark(#0B6B35,#6EE7A0);font-weight:700}.pr .bad{color:var(--bad);font-weight:700}.pr .warn{color:var(--acc);font-weight:700}
+.rank{margin:22px auto 0;max-width:660px;font-size:15px;color:var(--mut);text-align:center}
+@media(max-width:800px){.prods{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* cards */
+.ops{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:44px}
+.ops.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.op{background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:26px}
+.op .d{font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--acc);text-transform:uppercase}
+.op .n{font-family:'Oswald',Arial,sans-serif;font-size:40px;font-weight:700;color:var(--acc);line-height:1.1;margin-top:6px}
+.op h3{font-size:19px;margin:8px 0 8px;line-height:1.2}.op p{margin:0;color:var(--mut);font-size:15px}
+.op.hl{background:var(--gold);border-color:var(--gold);color:#171411}.op.hl .n,.op.hl .d{color:#171411}.op.hl p{color:#3A2C00}
+@media(max-width:900px){.ops,.ops.c3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.ops,.ops.c3{grid-template-columns:1fr}}
+
+.dark{background:var(--dark);color:#F4EEE2}.dark .tag{background:#3A2E0B;color:var(--gold)}.dark .sub,.dark .note{color:#B8AEA1}
+.dark .op{background:#1F1C18;border-color:#3A342B}.dark .op p{color:#B8AEA1}.dark .op .n,.dark .op .d{color:var(--gold)}
+.dark .op.hl{background:var(--gold);border-color:var(--gold)}.dark .op.hl p{color:#3A2C00}.dark .op.hl .n,.dark .op.hl .d{color:#171411}
+
+/* margin */
+.kp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px}
+.k{background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:30px 20px;text-align:center}
+.k .n{font-family:'Oswald',Arial,sans-serif;font-size:clamp(40px,5vw,58px);font-weight:700;white-space:nowrap}
+.k p{margin:6px 0 0;color:var(--mut);font-size:15px}
+.k.hl{background:var(--gold);border-color:var(--gold);color:#171411}.k.hl p{color:#3A2C00}
+.pill{display:table;margin:28px auto 0;background:var(--dark);color:#FFF;font-weight:700;padding:10px 18px;border-radius:12px;transform:rotate(-2deg);box-shadow:0 14px 30px -14px rgba(0,0,0,.6)}
+.pill::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--gold);margin-right:9px}
+@media(max-width:700px){.kp{grid-template-columns:1fr}}
+
+/* timeline */
+.tl{max-width:660px;margin:44px auto 0;position:relative;padding-left:46px}
+.tl::before{content:"";position:absolute;left:15px;top:8px;bottom:8px;width:2px;background:var(--gold)}
+.st{position:relative;margin-bottom:30px}.st:last-child{margin-bottom:0}
+.st i{position:absolute;left:-46px;top:0;width:32px;height:32px;border-radius:50%;border:2px solid var(--gold);background:var(--bg2);display:grid;place-items:center;font-style:normal;font-weight:800;font-size:13px;color:var(--acc)}
+.st .d{font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--acc);margin:0}.st h3{font-size:22px;margin:4px 0 6px}.st p{margin:0;color:var(--mut);font-size:15px}
+.st .pr2{display:inline-block;margin-top:8px;background:var(--dark);color:var(--gold);font-weight:800;font-size:15px;padding:5px 12px;border-radius:10px}
+
+/* chart */
+.chart{display:flex;align-items:flex-end;justify-content:center;gap:clamp(14px,4vw,40px);height:340px;margin-top:56px;position:relative}
+.bar{width:clamp(60px,12vw,120px);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.bar .v{font-weight:800;font-size:clamp(15px,2vw,20px);margin-bottom:8px;white-space:nowrap}
+.bar .c{width:100%;border-radius:14px 14px 8px 8px;background:var(--accbg);transform-origin:bottom;height:var(--h)}
+.js .bar .c{transform:scaleY(0);transition:transform 1s cubic-bezier(.2,.8,.2,1)}.js .chart.in .bar .c{transform:none}
+.bar.top .c{background:linear-gradient(180deg,#FFD25A,var(--gold))}
+.bar .x{margin-top:10px;font-size:13px;color:var(--mut);text-align:center;line-height:1.3}.bar .x b{color:var(--ink)}
+.note{color:var(--mut);text-align:center;font-size:15px;max-width:660px;margin:26px auto 0}
+@media(max-width:600px){.chart{height:280px}}
+
+/* phases */
+.ph{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:44px}
+.pc{border-radius:24px;padding:30px;border:1px solid var(--line);background:var(--bg2)}
+.pc.nx{background:var(--gold);border-color:var(--gold);color:#171411}
+.pc .s{display:inline-block;font-size:12px;font-weight:800;padding:4px 10px;border-radius:99px;background:light-dark(#D7F5E3,#16352A);color:light-dark(#0B5D2F,#6EE7A0)}
+.pc.nx .s{background:#171411;color:var(--gold)}
+.pc h3{font-size:26px;margin:12px 0 14px}.pc ul{margin:0;padding:0;list-style:none}
+.pc li{padding:9px 0;border-top:1px solid var(--line);font-size:15px;font-weight:600}.pc.nx li{border-color:rgba(0,0,0,.14)}
+@media(max-width:700px){.ph{grid-template-columns:1fr}}
+
+.note-box{max-width:740px;margin:0 auto;border:1px dashed var(--line);border-radius:20px;padding:22px 26px;color:var(--mut);font-size:15px}
+.note-box b{color:var(--ink)}
+.end{text-align:center;position:relative}.end img{width:110px;height:110px;border-radius:50%;margin-bottom:22px;border:3px solid var(--gold)}
+.end h2{max-width:780px;margin:0 auto}.end .cta{display:inline-block;margin-top:26px;background:var(--gold);color:#171411;font-weight:800;font-size:20px;padding:14px 26px;border-radius:16px}
+footer{padding:28px 16px 40px;text-align:center;color:#9C9286;font-size:13px;background:var(--dark)}
+footer b{color:#F4EEE2}
+</style>
+</head>
+<body>
+
+<header class="hero">
+<img class="bg" src="img/banner.jpg" alt="">
+<div>
+<img class="logo" src="img/logo.jpg" alt="Logo Camisa 7 Burguer">
+<p class="who">CAMISA 7 BURGUER × AUDENS</p>
+<p class="big">R$ <span data-n="23670">23.670</span></p>
+<p class="lbl">faturados em novembro. Agora é fazer o meio da semana entrar em campo.</p>
+<p class="ctx">Plano de crescimento · dezembro de 2026 · Tupã, SP</p>
+</div>
+<div class="scroll-cue"><span class="mouse"></span>role para ver a escalação</div>
+<div class="stripe"></div>
+</header>
+
+<section class="band">
+<div class="wrap">
+<p class="tag rv">ONDE A GENTE COMEÇA</p>
+<h2 class="rv">O fim de semana segura.<br>O meio da semana para.</h2>
+<div class="quote rv"><p>Novembro fechou em R$ 23,6 mil, com R$ 11 mil de custo fixo por mês. Quarta e quinta vendem entre R$ 150 e R$ 900 por dia.</p><small>O que ouvimos na reunião com a Aline e o Rodrigo</small></div>
+<div class="grid2">
+<div class="pt rv"><b>1</b>Clientes novos caíram de 34 para 15 no mês</div>
+<div class="pt rv"><b>2</b>Os lanches mais vendidos deixam pouco lucro</div>
+<div class="pt rv"><b>3</b>4 lanches vendem no zero a zero ou no prejuízo</div>
+<div class="pt rv"><b>4</b>Nenhum combo fixo nem oferta por dia da semana</div>
+</div>
+</div>
+</section>
+
+<section class="band alt">
+<div class="wrap">
+<p class="tag rv">O QUE MAIS SAI</p>
+<h2 class="rv">Os campeões<br>do cardápio</h2>
+<p class="sub rv">Unidades vendidas de 10/11 a 10/12 e quanto cada uma deixa de lucro, já com todos os custos.</p>
+<div class="prods">
+<div class="pr rv"><img src="img/romario.jpg" alt="Romário Bacon Salada"><div><h3>Romário Bacon Salada</h3><p>46 vendidos · <span class="warn">lucro ≈ R$ 0</span></p></div></div>
+<div class="pr rv"><img src="img/roberto.jpg" alt="Roberto Carlos Salada"><div><h3>Roberto Carlos Salada</h3><p>43 vendidos · <span class="ok">R$ 3,30 cada</span></p></div></div>
+<div class="pr rv"><img src="img/adriano.jpg" alt="Adriano Imperador"><div><h3>Adriano Imperador</h3><p>42 vendidos · <span class="bad">prejuízo</span></p></div></div>
+<div class="pr rv"><img src="img/kaka.jpg" alt="Kaká Burguer"><div><h3>Kaká Burguer</h3><p>24 vendidos · <span class="ok">R$ 4,39 cada</span></p></div></div>
+</div>
+<p class="rank rv">Também no topo: <b style="color:var(--ink)">Ronaldo Fenômeno</b> (40), <b style="color:var(--ink)">X-Burguer</b> (32) e a <b style="color:var(--ink)">Porção Paulista</b>, com 78 vendidas.</p>
+</div>
+</section>
+
+<section class="band dark">
+<div class="wrap">
+<p class="tag rv">ALERTA DE PREÇO</p>
+<h2 class="rv">Quatro lanches jogam<br>contra o caixa</h2>
+<p class="sub rv">Antes de qualquer promoção, a sugestão é subir de R$ 4 a R$ 5 nesses lanches. Promo em cima de lanche no prejuízo só aumenta a perda.</p>
+<div class="ops">
+<div class="op rv"><p class="d">3º mais vendido</p><p class="n">−6,2%</p><h3>Adriano Imperador</h3><p>Perde cerca de R$ 3,40 em cada um, a R$ 55.</p></div>
+<div class="op rv"><p class="d">Prejuízo</p><p class="n">−6,1%</p><h3>Rei Pelé Picles</h3><p>Perde cerca de R$ 2,40 em cada um, a R$ 39.</p></div>
+<div class="op rv"><p class="d">Prejuízo</p><p class="n">−0,9%</p><h3>Neymar Melt</h3><p>Quase empatado, a R$ 46.</p></div>
+<div class="op hl rv"><p class="d">O mais vendido</p><p class="n">≈ 0%</p><h3>Romário Bacon</h3><p>46 vendidos e o lucro praticamente some.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<p class="tag rv">ONDE ESTÁ O LUCRO</p>
+<h2 class="rv">A porção de R$ 10 deixa mais<br>que o lanche de R$ 40</h2>
+<div class="kp">
+<div class="k hl rv"><div class="n"><span data-n="52">52</span>%</div><p>de lucro na Porção Paulista, a mais vendida da casa (78)</p></div>
+<div class="k rv"><div class="n">R$ 14,57</div><p>de lucro em cada Porção Brasileirão de R$ 30</p></div>
+<div class="k rv"><div class="n">R$ 0</div><p>é o que sobra de um Romário Bacon de R$ 40</p></div>
+</div>
+<p class="pill rv">a regra dos combos: lanche campeão + porção que dá lucro</p>
+</div>
+</section>
+
+<section class="band alt">
+<div class="wrap">
+<p class="tag rv">A ESCALAÇÃO</p>
+<h2 class="rv">4 combos fixos,<br>todos no lucro</h2>
+<p class="sub rv">Montados e calculados no Audens Finance da loja, já contando o custo fixo.</p>
+<div class="ops">
+<div class="op rv"><p class="d">Individual</p><p class="n">R$ 44,88</p><h3>Combo Craque</h3><p>Kaká + Paulista + Coca lata · 12% off · lucro R$ 3,42</p></div>
+<div class="op rv"><p class="d">Individual</p><p class="n">R$ 48,06</p><h3>Combo Clássico</h3><p>Roberto Carlos + Paulista + Coca lata · 11% off · lucro R$ 2,51</p></div>
+<div class="op hl rv"><p class="d">Para dois</p><p class="n">R$ 96,90</p><h3>Combo Casal</h3><p>Kaká + Roberto Carlos + Brasileirão + Coca 1L · 15% off · lucro R$ 5,48</p></div>
+<div class="op rv"><p class="d">Família</p><p class="n">R$ 149,52</p><h3>Combo Galera</h3><p>2 X-Burguer + 2 X-Salada + Brasileirão + Coca 2L · 11% off · lucro R$ 4,74</p></div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<p class="tag rv">UMA OFERTA POR DIA</p>
+<h2 class="rv">Cada dia fraco ganha<br>um motivo para pedir</h2>
+<p class="sub rv">O mesmo modelo que roda na Burger FC: oferta fixa por dia, sempre igual, para o cliente decorar.</p>
+<div class="tl">
+<div class="st rv"><i>S</i><p class="d">SEGUNDA</p><h3>Segunda dos Campeões</h3><p>15% off no Kaká, Roberto Carlos e X-Salada.</p><span class="pr2">Kaká por R$ 28,90</span></div>
+<div class="st rv"><i>T</i><p class="d">TERÇA</p><h3>Terça do Casal</h3><p>Combo Casal com mais 5% de desconto.</p><span class="pr2">R$ 91,90</span></div>
+<div class="st rv"><i>Q</i><p class="d">QUARTA</p><h3>Quarta do Trio</h3><p>Leve 3 X-Burguer, pague 2.</p><span class="pr2">3 lanches por R$ 56</span></div>
+<div class="st rv"><i>Q</i><p class="d">QUINTA</p><h3>Quinta da Porção</h3><p>Compre 2 lanches e ganhe uma Porção Paulista.</p><span class="pr2">Porção grátis</span></div>
+</div>
+<p class="note rv">Hoje a loja abre de quarta a domingo. Começamos por quarta e quinta; segunda e terça entram se a loja decidir abrir.</p>
+</div>
+</section>
+
+<section class="band alt">
+<div class="wrap">
+<p class="tag rv">POR QUE VALE A PENA</p>
+<h2 class="rv">O custo fixo já está pago.<br>Cada pedido a mais ajuda.</h2>
+<p class="sub rv">Quanto cada oferta deixa no caixa depois de insumos e taxas, antes do aluguel e das contas fixas.</p>
+<div class="chart rv">
+<div class="bar"><span class="v">R$ 13,28</span><span class="c" style="--h:31%"></span><span class="x"><b>Segunda</b><br>por Kaká</span></div>
+<div class="bar top"><span class="v">R$ 43,07</span><span class="c" style="--h:100%"></span><span class="x"><b>Terça</b><br>por Combo Casal</span></div>
+<div class="bar"><span class="v">R$ 18,16</span><span class="c" style="--h:42%"></span><span class="x"><b>Quarta</b><br>por pedido</span></div>
+<div class="bar"><span class="v">R$ 27,18</span><span class="c" style="--h:63%"></span><span class="x"><b>Quinta</b><br>por pedido</span></div>
+</div>
+<p class="note rv">O cuidado é na quarta: ela só vale se trouxer pedido novo, não se quem já pedia 2 passar a levar 3. A quinta é a mais segura, porque o brinde custa R$ 2,13 de insumo.</p>
+</div>
+</section>
+
+<section class="band dark">
+<div class="wrap">
+<p class="tag rv">UPSELL</p>
+<h2 class="rv">Vender mais<br>em cada pedido</h2>
+<p class="sub rv">Meta: +R$ 4 por pedido, sem precisar de cliente novo.</p>
+<div class="ops">
+<div class="op hl rv"><p class="d">Em todo lanche</p><p class="n">+R$ 14,90</p><h3>Transforme em combo</h3><p>Porção Paulista + Coca lata junto com o lanche.</p></div>
+<div class="op rv"><p class="d">Bebida</p><p class="n">+R$ 5</p><h3>Lata vira Coca 1L</h3><p>Para quem pede para dois ou mais.</p></div>
+<div class="op rv"><p class="d">Porção</p><p class="n">R$ 24,90</p><h3>Brasileirão junto</h3><p>A porção de maior lucro, com preço de acompanhamento.</p></div>
+<div class="op rv"><p class="d">Molhos</p><p class="n">R$ 4</p><h3>Molho extra</h3><p>Verde e maionese grill defumada no fim do pedido.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band alt">
+<div class="wrap">
+<p class="tag rv">FASE 1 × FASE 2</p>
+<h2 class="rv">O plano está montado.<br>Agora é entrar em campo.</h2>
+<div class="ph">
+<div class="pc rv"><span class="s">feito</span><h3>Fase 1</h3><ul><li>Reunião de diagnóstico com a loja</li><li>Raio-x de vendas por produto</li><li>Lucro de cada lanche no Audens Finance</li><li>4 combos e 4 ofertas da semana calculados</li><li>Proposta de upsell</li></ul></div>
+<div class="pc nx rv"><span class="s">próxima</span><h3>Fase 2</h3><ul><li>Corrigir o preço dos 4 lanches no prejuízo</li><li>Subir combos e upsell no cardápio</li><li>Ligar as ofertas de quarta e quinta</li><li>Natal e Ano-Novo com o Combo Galera em destaque</li><li>Acompanhar pedidos por dia e clientes novos toda semana</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="band" style="padding-block:24px 56px">
+<div class="note-box rv"><b>De onde vêm os números.</b> Vendas por produto do Cardápio Web da loja, de 10/11 a 10/12/2026. Custos, margens e lucro de cada item, dos combos e das ofertas: Audens Finance da loja, com o custo fixo dividido entre os produtos. Faturamento, custo fixo e clientes novos: o que a loja contou na reunião.</div>
+</section>
+
+<section class="band dark end">
+<div class="wrap">
+<img class="rv" src="img/logo.jpg" alt="Logo Camisa 7 Burguer">
+<p class="tag rv">EM RESUMO</p>
+<h2 class="rv">Preço certo, combo com porção e uma oferta por dia.</h2>
+<p class="sub rv">Com o ok de vocês, a Audens sobe tudo no cardápio desligado, vocês conferem e a gente liga.</p>
+<p class="cta rv">Bora pra cima, Aline e Rodrigo.</p>
+</div>
+<div class="stripe"></div>
+</section>
+<footer><b>Audens Company</b> · Dados: Cardápio Web (10/11 a 10/12/2026), Audens Finance da loja e reunião de dezembro.</footer>
+
+<script>
+{
+document.documentElement.classList.add('js');
+const fmt=n=>Math.round(n).toLocaleString('pt-BR');
+const count=el=>{const t=+el.dataset.n,d=1200,s=performance.now();const step=now=>{const p=Math.min(1,(now-s)/d);el.textContent=fmt(t*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const io=new IntersectionObserver(es=>{for(const e of es){if(!e.isIntersecting)continue;const el=e.target;el.classList.add('in');if(!reduce)el.querySelectorAll('[data-n]').forEach(count);io.unobserve(el)}},{threshold:.2});
+document.querySelectorAll('.rv,.chart').forEach((el,i)=>{el.style.transitionDelay=(el.classList.contains('rv')?(i%4)*80:0)+'ms';io.observe(el)});
+if(!reduce)document.querySelectorAll('.hero [data-n]').forEach(count);
+}
+</script>
+</body>
+</html>
