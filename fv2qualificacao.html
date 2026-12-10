@@ -232,7 +232,7 @@ var FBQ_STANDARD = { lead_submit:'Lead', schedule_view:'ViewContent' };
   }
   function enqueue(name,params){
     queue.push({e:name,p:params||{},t:Date.now()});
-    if(name==='lead_submit'||name==='meeting_booked'||name==='qualified_lead'){ flush(); return; }
+    if(name==='lead_submit'||name==='meeting_booked'||name==='qualified_lead'||name==='icp_lead'){ flush(); return; }
     if(!timer) timer=setTimeout(function(){flush();},4000);
   }
   addEventListener('visibilitychange',function(){ if(document.visibilityState==='hidden') flush(true); });
@@ -423,7 +423,7 @@ function renderFinal(wrap){
   /* ABAIXO DO CORTE (< R$50 mil): arquiva direto (salvo na base, SEM mensagem/cadência) + tela honesta com o canal do YouTube. */
   if(fc==='0-40'){
     pushEvent('lp_vivendo_view',pedEv({faixa:fc}));
-    if(!leadSent){ leadSent=true; enviarCRM({status:'arquivado',destino:'vivendo'}); }
+    if(!leadSent){ leadSent=true; enviarCRM({status:'',destino:'vivendo'}); /* regra 10/12: todo lead vai pro CRM e o João chama */ }
     wrap.innerHTML = tplYoutube();
     stage.appendChild(wrap);
     var cb=document.getElementById('ytBtn'); if(cb) cb.addEventListener('click',function(){ pushEvent('youtube_click'); });
@@ -609,6 +609,8 @@ function attemptNext(s){
   }
   /* Contato (nome+WhatsApp) já foi coletado no início — aqui só roteia a qualificação. */
   /* Abaixo do corte (< R$50 mil): não precisa de disposto/Instagram -> vai direto pro final (tela YouTube + arquiva) */
+  /* ICP (R$60 mil+): evento próprio pro Meta, independe do 'disposto' */
+  if(s.key==='faturamento' && (faixaCod()==='60-100'||faixaCod()==='100+') && !window.__icpTracked){ window.__icpTracked=true; pushEvent('icp_lead',pedEv({faixa:faixaCod()})); }
   if(s.key==='faturamento' && faixaCod()==='0-40'){ go(steps.length-1); return; }
   /* Ao terminar a qualificação (disposto): marca o qualificado e decide se ainda pede Instagram */
   if(s.key==='disposto'){

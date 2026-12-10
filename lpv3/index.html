@@ -91,7 +91,7 @@ a.rcard:hover{transform:translateY(-3px);border-color:var(--pp2)}
   function device(){return /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent)?'mobile':'desktop';}
   var queue=[],timer=null;
   function flush(beacon){if(timer){clearTimeout(timer);timer=null;}if(!queue.length)return;var batch=queue.splice(0,queue.length);var payload=JSON.stringify({sid:sid,page:location.pathname,device:device(),ref:(document.referrer||''),utms:UTMS,variante:'lp-v3',events:batch});try{if(beacon&&navigator.sendBeacon){navigator.sendBeacon(TRACK_URL,new Blob([payload],{type:'text/plain'}));}else{fetch(TRACK_URL,{method:'POST',mode:'cors',keepalive:true,headers:{'Content-Type':'application/json'},body:payload}).catch(function(){});}}catch(e){}}
-  function enqueue(name,params){queue.push({e:name,p:params||{},t:Date.now()});if(name==='lead_submit'||name==='qualified_lead'){flush();return;}if(!timer)timer=setTimeout(flush,4000);}
+  function enqueue(name,params){queue.push({e:name,p:params||{},t:Date.now()});if(name==='lead_submit'||name==='qualified_lead'||name==='icp_lead'){flush();return;}if(!timer)timer=setTimeout(flush,4000);}
   addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush(true);});
   addEventListener('pagehide',function(){flush(true);});
   window.__ownTrack=enqueue;
@@ -299,7 +299,7 @@ function isEmail(v){return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);}
  if(!(nome&&isEmail(email)&&tel.replace(/\D/g,'').length>=10&&fat)){err.classList.add('on');return;}err.classList.remove('on');
  var LOW=['até 10 mil','10 mil até 20 mil','20 mil até 40 mil'];var faixaBaixa=LOW.indexOf(fat)>-1;
  enviarCRM({nome:nome,email:email,telefone:tel,faturamento:fat,empresa:(f.querySelector('[name="empresa"]')||{}).value||'',status:faixaBaixa?'vivendo':'',destino:faixaBaixa?'vivendo':'',origem:'lp-v3',variante_lp:'lp-v3',variante:'lp-v3',utm_source:utm('utm_source')||'meta',utm_campaign:utm('utm_campaign','campaign'),utm_medium:utm('utm_medium','adset'),utm_content:utm('utm_content','ad'),campaign_id:utm('campaign_id'),adset_id:utm('adset_id'),ad_id:utm('ad_id'),ad:utm('utm_content','ad'),campanha:utm('utm_campaign','campaign'),conjunto:utm('utm_medium','adset'),fbp:(document.cookie.match(/_fbp=([^;]+)/)||[])[1]||'',fbc:(document.cookie.match(/_fbc=([^;]+)/)||[])[1]||''});
- pushEvent('lead_submit',{form:'lp-v3',faturamento:fat});if(!faixaBaixa)pushEvent('qualified_lead',{faturamento:fat});
+ pushEvent('lead_submit',{form:'lp-v3',faturamento:fat});if(!faixaBaixa)pushEvent('qualified_lead',{faturamento:fat});if(!faixaBaixa&&fat!=='40 mil até 60 mil')pushEvent('icp_lead',{faturamento:fat});
  if(faixaBaixa){pushEvent('comunidade_view',{faturamento:fat});done.innerHTML='<div class=\"ok\">Valeu pela sinceridade! 🙌</div><p style=\"color:var(--muted);margin:10px 0 16px\">Pelo seu momento, investir em anúncios ainda não é o próximo passo — e a gente fala isso de dono pra dono. Mas tem um lugar feito pra essa fase: o <b style=\"color:#fff\">Audens Club</b>, onde donos de delivery aprendem a crescer com estrutura (precificação, marketing, gestão e finanças).</p><a href=\"https://www.audensclub.com.br/\" target=\"_blank\" rel=\"noopener\" class=\"btn-green\" style=\"display:block;text-decoration:none;text-align:center\" onclick=\"try{pushEvent(&#39;comunidade_click&#39;)}catch(e){}\">Quero entrar no Audens Club →</a>';f.style.display='none';done.style.display='block';return;}
  f.style.display='none';done.style.display='block';});
 })();
