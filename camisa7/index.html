@@ -141,7 +141,7 @@ footer b{color:#F4EEE2}
 <div class="grid2">
 <div class="pt rv"><b>1</b>Quarta e quinta juntas vendem metade de um sábado</div>
 <div class="pt rv"><b>2</b>Os lanches mais vendidos deixam pouco lucro</div>
-<div class="pt rv"><b>3</b>4 lanches vendem no zero a zero ou no prejuízo</div>
+<div class="pt rv"><b>3</b>4 itens do cardápio ainda dão prejuízo</div>
 <div class="pt rv"><b>4</b>Nenhum combo fixo nem oferta por dia da semana</div>
 </div>
 </div>
@@ -160,103 +160,152 @@ footer b{color:#F4EEE2}
 </div>
 </section>
 
+<style>
+.tblw{overflow-x:auto;margin-top:40px;border-radius:20px;border:1px solid var(--line);background:var(--bg2)}
+.tbl{width:100%;border-collapse:collapse;font-size:15px;min-width:640px}
+.tbl th{text-align:left;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);padding:14px 16px;border-bottom:2px solid var(--line);font-weight:800}
+.tbl td{padding:13px 16px;border-bottom:1px solid var(--line)}
+.tbl tr:last-child td{border-bottom:none}
+.tbl .r{text-align:right;white-space:nowrap}
+.tbl b{font-weight:800}
+.dark .tblw{background:#1F1C18;border-color:#3A342B}.dark .tbl th{color:#B8AEA1;border-color:#3A342B}.dark .tbl td{border-color:#3A342B}
+.neg{color:var(--bad);font-weight:700}.pos{color:light-dark(#0B6B35,#6EE7A0);font-weight:700}
+.dark .neg{color:#FF8A80}.dark .pos{color:#6EE7A0}
+.explain{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:40px}
+.ex{background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:26px}
+.ex h3{font-size:22px;margin-bottom:10px}.ex p{margin:0;color:var(--mut);font-size:15px}
+.ex.hl{background:var(--gold);border-color:var(--gold);color:#171411}.ex.hl p{color:#3A2C00}
+@media(max-width:700px){.explain{grid-template-columns:1fr}}
+.op .sm{display:block;margin-top:10px;font-size:13px;font-weight:700;color:var(--mut)}
+.op.hl .sm{color:#3A2C00}.dark .op .sm{color:#B8AEA1}.dark .op.hl .sm{color:#3A2C00}
+.op .de{font-size:14px;color:var(--mut);text-decoration:line-through;margin-top:4px}
+.op.hl .de{color:#3A2C00}.dark .op .de{color:#9C9286}.dark .op.hl .de{color:#3A2C00}
+</style>
+
 <section class="band alt">
 <div class="wrap">
 <p class="tag rv">O QUE MAIS SAI</p>
 <h2 class="rv">Os campeões<br>do cardápio</h2>
-<p class="sub rv">Unidades vendidas de 10/11 a 10/12 e quanto cada uma deixa de lucro, já com todos os custos.</p>
+<p class="sub rv">Unidades vendidas de 10/11 a 10/12 e o lucro de cada uma no Audens Finance, já com todos os custos.</p>
 <div class="prods">
-<div class="pr rv"><img src="img/romario.jpg" alt="Romário Bacon Salada"><div><h3>Romário Bacon Salada</h3><p>46 vendidos · <span class="warn">lucro ≈ R$ 0</span></p></div></div>
-<div class="pr rv"><img src="img/roberto.jpg" alt="Roberto Carlos Salada"><div><h3>Roberto Carlos Salada</h3><p>43 vendidos · <span class="ok">R$ 3,30 cada</span></p></div></div>
-<div class="pr rv"><img src="img/adriano.jpg" alt="Adriano Imperador"><div><h3>Adriano Imperador</h3><p>42 vendidos · <span class="bad">prejuízo</span></p></div></div>
-<div class="pr rv"><img src="img/kaka.jpg" alt="Kaká Burguer"><div><h3>Kaká Burguer</h3><p>24 vendidos · <span class="ok">R$ 4,39 cada</span></p></div></div>
+<div class="pr rv"><img src="img/romario.jpg" alt="Romário Bacon Salada"><div><h3>Romário Bacon Salada</h3><p>46 vendidos · <span class="warn">lucro R$ 1,68</span></p></div></div>
+<div class="pr rv"><img src="img/roberto.jpg" alt="Roberto Carlos Salada"><div><h3>Roberto Carlos Salada</h3><p>43 vendidos · <span class="ok">lucro R$ 4,65</span></p></div></div>
+<div class="pr rv"><img src="img/adriano.jpg" alt="Adriano Imperador"><div><h3>Adriano Imperador</h3><p>42 vendidos · <span class="bad">prejuízo R$ 1,27</span></p></div></div>
+<div class="pr rv"><img src="img/kaka.jpg" alt="Kaká Burguer"><div><h3>Kaká Burguer</h3><p>24 vendidos · <span class="ok">lucro R$ 5,49</span></p></div></div>
 </div>
-<p class="rank rv">Também no topo: <b style="color:var(--ink)">Ronaldo Fenômeno</b> (40), <b style="color:var(--ink)">X-Burguer</b> (32) e a <b style="color:var(--ink)">Porção Paulista</b>, com 78 vendidas.</p>
+<p class="rank rv">Também no topo: <b style="color:var(--ink)">Ronaldo Fenômeno</b> (40), <b style="color:var(--ink)">X-Burguer</b> (32), <b style="color:var(--ink)">X-Bacon</b> (29) e a <b style="color:var(--ink)">Porção Paulista</b>, com 78 vendidas.</p>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<p class="tag rv">DOIS JEITOS DE OLHAR O LUCRO</p>
+<h2 class="rv">Lucro no Finance<br>e sobra no caixa</h2>
+<p class="sub rv">Os dois números estão certos. Eles respondem perguntas diferentes.</p>
+<div class="explain">
+<div class="ex rv"><h3>Lucro no Finance</h3><p>Tira de cada venda 40% do preço para pagar os R$ 9.500 de custo fixo, como se o fixo crescesse a cada venda. Serve para formar o preço de cardápio.</p></div>
+<div class="ex hl rv"><h3>Sobra no caixa</h3><p>Preço menos insumos e 5% de imposto e taxas. O custo fixo não muda com 1 pedido a mais, então é isso que um pedido novo soma ao lucro do mês.</p></div>
+</div>
+<div class="tblw rv"><table class="tbl">
+<tr><th>Lanche</th><th class="r">Vendidos</th><th class="r">Preço</th><th class="r">Lucro no Finance</th><th class="r">Sobra no caixa</th></tr>
+<tr><td><b>Romário Bacon</b></td><td class="r">46</td><td class="r">R$ 40</td><td class="r">R$ 1,68 (4%)</td><td class="r"><b>R$ 20,03</b></td></tr>
+<tr><td><b>Roberto Carlos</b></td><td class="r">43</td><td class="r">R$ 37</td><td class="r">R$ 4,65 (13%)</td><td class="r"><b>R$ 19,98</b></td></tr>
+<tr><td><b>Adriano Imperador</b></td><td class="r">42</td><td class="r">R$ 55</td><td class="r neg">−R$ 1,27</td><td class="r"><b>R$ 25,86</b></td></tr>
+<tr><td><b>Ronaldo Fenômeno</b></td><td class="r">40</td><td class="r">R$ 37</td><td class="r">R$ 2,52 (7%)</td><td class="r"><b>R$ 18,98</b></td></tr>
+<tr><td><b>X-Burguer</b></td><td class="r">32</td><td class="r">R$ 28</td><td class="r">R$ 3,71 (13%)</td><td class="r"><b>R$ 15,21</b></td></tr>
+<tr><td><b>X-Bacon</b></td><td class="r">29</td><td class="r">R$ 38</td><td class="r">R$ 2,63 (7%)</td><td class="r"><b>R$ 19,51</b></td></tr>
+<tr><td><b>X-Salada</b></td><td class="r">26</td><td class="r">R$ 32</td><td class="r">R$ 3,45 (11%)</td><td class="r"><b>R$ 17,01</b></td></tr>
+<tr><td><b>Kaká</b></td><td class="r">24</td><td class="r">R$ 34</td><td class="r">R$ 5,49 (16%)</td><td class="r"><b>R$ 18,93</b></td></tr>
+<tr><td><b>Porção Paulista</b></td><td class="r">78</td><td class="r">R$ 10</td><td class="r">R$ 0,67 (7%)</td><td class="r"><b>R$ 5,12</b></td></tr>
+</table></div>
 </div>
 </section>
 
 <section class="band dark">
 <div class="wrap">
 <p class="tag rv">ALERTA DE PREÇO</p>
-<h2 class="rv">Quatro lanches jogam<br>contra o caixa</h2>
-<p class="sub rv">Antes de qualquer promoção, a sugestão é subir de R$ 4 a R$ 5 nesses lanches. Promo em cima de lanche no prejuízo só aumenta a perda.</p>
+<h2 class="rv">Quatro itens ainda<br>jogam contra o caixa</h2>
+<p class="sub rv">Antes de dar desconto, a sugestão é levar esses itens para perto do preço que o Audens Finance sugere.</p>
 <div class="ops">
-<div class="op rv"><p class="d">3º mais vendido</p><p class="n">−6,2%</p><h3>Adriano Imperador</h3><p>Perde cerca de R$ 3,40 em cada um, a R$ 55.</p></div>
-<div class="op rv"><p class="d">Prejuízo</p><p class="n">−6,1%</p><h3>Rei Pelé Picles</h3><p>Perde cerca de R$ 2,40 em cada um, a R$ 39.</p></div>
-<div class="op rv"><p class="d">Prejuízo</p><p class="n">−0,9%</p><h3>Neymar Melt</h3><p>Quase empatado, a R$ 46.</p></div>
-<div class="op hl rv"><p class="d">O mais vendido</p><p class="n">≈ 0%</p><h3>Romário Bacon</h3><p>46 vendidos e o lucro praticamente some.</p></div>
+<div class="op rv"><p class="d">3º mais vendido</p><p class="n">−2,3%</p><h3>Adriano Imperador</h3><p>R$ 55 hoje. Preço sugerido: R$ 66,20.</p></div>
+<div class="op rv"><p class="d">Prejuízo</p><p class="n">−1,4%</p><h3>Rei Pelé Picles</h3><p>R$ 39 hoje. Preço sugerido: R$ 46,50.</p></div>
+<div class="op rv"><p class="d">Prejuízo</p><p class="n">−6,6%</p><h3>Champions League</h3><p>R$ 20 hoje. Preço sugerido: R$ 25.</p></div>
+<div class="op hl rv"><p class="d">Prejuízo</p><p class="n">−4,7%</p><h3>Porção Libertadores</h3><p>R$ 45 hoje. Preço sugerido: R$ 55,40.</p></div>
 </div>
-</div>
-</section>
-
-<section class="band">
-<div class="wrap">
-<p class="tag rv">ONDE ESTÁ O LUCRO</p>
-<h2 class="rv">A porção de R$ 10 deixa mais<br>que o lanche de R$ 40</h2>
-<div class="kp">
-<div class="k hl rv"><div class="n"><span data-n="52">52</span>%</div><p>de lucro na Porção Paulista, a mais vendida da casa (78)</p></div>
-<div class="k rv"><div class="n">R$ 14,57</div><p>de lucro em cada Porção Brasileirão de R$ 30</p></div>
-<div class="k rv"><div class="n">R$ 0</div><p>é o que sobra de um Romário Bacon de R$ 40</p></div>
-</div>
-<p class="pill rv">a regra dos combos: lanche campeão + porção que dá lucro</p>
 </div>
 </section>
 
 <section class="band alt">
 <div class="wrap">
-<p class="tag rv">A ESCALAÇÃO</p>
-<h2 class="rv">4 combos fixos,<br>todos no lucro</h2>
-<p class="sub rv">Montados e calculados no Audens Finance da loja, já contando o custo fixo.</p>
+<p class="tag rv">A ESCALAÇÃO · COMBOS FIXOS</p>
+<h2 class="rv">4 combos,<br>todos com mais de 20% off</h2>
+<p class="sub rv">Dois individuais, um para o casal e um para a família. Calculados no Audens Finance da loja.</p>
 <div class="ops">
-<div class="op rv"><p class="d">Individual</p><p class="n">R$ 44,88</p><h3>Combo Craque</h3><p>Kaká + Paulista + Coca lata · 12% off · lucro R$ 3,42</p></div>
-<div class="op rv"><p class="d">Individual</p><p class="n">R$ 48,06</p><h3>Combo Clássico</h3><p>Roberto Carlos + Paulista + Coca lata · 11% off · lucro R$ 2,51</p></div>
-<div class="op hl rv"><p class="d">Para dois</p><p class="n">R$ 96,90</p><h3>Combo Casal</h3><p>Kaká + Roberto Carlos + Brasileirão + Coca 1L · 15% off · lucro R$ 5,48</p></div>
-<div class="op rv"><p class="d">Família</p><p class="n">R$ 149,52</p><h3>Combo Galera</h3><p>2 X-Burguer + 2 X-Salada + Brasileirão + Coca 2L · 11% off · lucro R$ 4,74</p></div>
+<div class="op rv"><p class="d">Individual · 21,8% off</p><p class="n">R$ 39,90</p><p class="de">de R$ 51</p><h3>Combo Craque</h3><p>Kaká + Paulista + Coca lata</p><span class="sm">Sobra no caixa R$ 16,45 · Finance −R$ 4,80</span></div>
+<div class="op rv"><p class="d">Individual · 22,4% off</p><p class="n">R$ 41,90</p><p class="de">de R$ 54</p><h3>Combo Clássico</h3><p>Roberto Carlos + Paulista + Coca lata</p><span class="sm">Sobra no caixa R$ 16,55 · Finance −R$ 6,64</span></div>
+<div class="op hl rv"><p class="d">Para dois · 21,1% off</p><p class="n">R$ 89,90</p><p class="de">de R$ 114</p><h3>Combo Casal</h3><p>Kaká + Roberto Carlos + Brasileirão + Coca 1L</p><span class="sm">Sobra no caixa R$ 36,37 · Finance −R$ 13,17</span></div>
+<div class="op rv"><p class="d">Família · 22,7% off</p><p class="n">R$ 129,90</p><p class="de">de R$ 168</p><h3>Combo Galera</h3><p>2 X-Burguer + 2 X-Salada + Brasileirão + Coca 2L</p><span class="sm">Sobra no caixa R$ 49,34 · Finance −R$ 24,25</span></div>
 </div>
+<p class="note rv">Cuidado: um Kaká sozinho deixa R$ 18,93 no caixa e o Combo Craque deixa R$ 16,45. O combo com 20% de desconto só se paga quando traz pedido novo ou leva o cliente que pediria só o lanche a pedir mais.</p>
 </div>
 </section>
 
 <section class="band">
 <div class="wrap">
 <p class="tag rv">UMA OFERTA POR DIA</p>
-<h2 class="rv">Cada dia fraco ganha<br>um motivo para pedir</h2>
+<h2 class="rv">Segunda a quinta,<br>sempre acima de 20% off</h2>
 <p class="sub rv">O mesmo modelo que roda na Burger FC: oferta fixa por dia, sempre igual, para o cliente decorar.</p>
 <div class="tl">
-<div class="st rv"><i>S</i><p class="d">SEGUNDA</p><h3>Segunda dos Campeões</h3><p>15% off no Kaká, Roberto Carlos e X-Salada.</p><span class="pr2">Kaká por R$ 28,90</span></div>
-<div class="st rv"><i>T</i><p class="d">TERÇA</p><h3>Terça do Casal</h3><p>Combo Casal com mais 5% de desconto.</p><span class="pr2">R$ 91,90</span></div>
-<div class="st rv"><i>Q</i><p class="d">QUARTA</p><h3>Quarta do Trio</h3><p>Leve 3 X-Burguer, pague 2.</p><span class="pr2">3 lanches por R$ 56</span></div>
-<div class="st rv"><i>Q</i><p class="d">QUINTA</p><h3>Quinta da Porção</h3><p>Compre 2 lanches e ganhe uma Porção Paulista.</p><span class="pr2">Porção grátis</span></div>
+<div class="st rv"><i>S</i><p class="d">SEGUNDA · 22% OFF</p><h3>Combo Fenômeno</h3><p>Ronaldo Fenômeno + Porção Paulista + Coca lata. De R$ 54.</p><span class="pr2">R$ 41,90</span></div>
+<div class="st rv"><i>T</i><p class="d">TERÇA · 22% OFF</p><h3>Dupla de Ataque</h3><p>Romário Bacon + Ronaldo Fenômeno + Coca 1L. Os dois atacantes mais vendidos da casa. De R$ 90.</p><span class="pr2">R$ 69,90</span></div>
+<div class="st rv"><i>Q</i><p class="d">QUARTA · 29% A 33% OFF</p><h3>Leve 3, pague 2 nos X</h3><p>O cliente monta 3 entre X-Burguer, X-Salada e X-Bacon e paga os 2 mais caros.</p><span class="pr2">3 X-Burguer por R$ 56</span></div>
+<div class="st rv"><i>Q</i><p class="d">QUINTA · 22% OFF</p><h3>Combo Bacon</h3><p>X-Bacon + Porção Paulista + Coca lata. De R$ 55.</p><span class="pr2">R$ 42,90</span></div>
 </div>
-<p class="note rv">Hoje a loja abre de quarta a domingo. Começamos por quarta e quinta; segunda e terça entram se a loja decidir abrir.</p>
+<p class="note rv">Hoje a loja abre de quarta a domingo. Segunda e terça entram se a loja decidir abrir; se não, começamos por quarta e quinta.</p>
 </div>
 </section>
 
 <section class="band alt">
 <div class="wrap">
-<p class="tag rv">POR QUE VALE A PENA</p>
-<h2 class="rv">O custo fixo já está pago.<br>Cada pedido a mais ajuda.</h2>
-<p class="sub rv">Quanto cada oferta deixa no caixa depois de insumos e taxas, antes do aluguel e das contas fixas.</p>
-<div class="chart rv">
-<div class="bar"><span class="v">R$ 13,28</span><span class="c" style="--h:31%"></span><span class="x"><b>Segunda</b><br>por Kaká</span></div>
-<div class="bar top"><span class="v">R$ 43,07</span><span class="c" style="--h:100%"></span><span class="x"><b>Terça</b><br>por Combo Casal</span></div>
-<div class="bar"><span class="v">R$ 18,16</span><span class="c" style="--h:42%"></span><span class="x"><b>Quarta</b><br>por pedido</span></div>
-<div class="bar"><span class="v">R$ 27,18</span><span class="c" style="--h:63%"></span><span class="x"><b>Quinta</b><br>por pedido</span></div>
-</div>
-<p class="note rv">O cuidado é na quarta: ela só vale se trouxer pedido novo, não se quem já pedia 2 passar a levar 3. A quinta é a mais segura, porque o brinde custa R$ 2,13 de insumo.</p>
+<p class="tag rv">QUANDO A PROMO SE PAGA</p>
+<h2 class="rv">O que importa é quantos<br>pedidos são novos</h2>
+<p class="sub rv">Pedido novo soma a sobra inteira. Pedido que viria de qualquer jeito a preço cheio perde o desconto.</p>
+<div class="tblw rv"><table class="tbl">
+<tr><th>Oferta</th><th class="r">Sobra a preço cheio</th><th class="r">Sobra na promo</th><th class="r">Perda se já viria</th><th class="r">Mínimo de pedidos novos</th></tr>
+<tr><td><b>Seg · Combo Fenômeno</b></td><td class="r">R$ 27,05</td><td class="r pos">R$ 15,55</td><td class="r neg">−R$ 11,50</td><td class="r"><b>42%</b></td></tr>
+<tr><td><b>Ter · Dupla de Ataque</b></td><td class="r">R$ 44,86</td><td class="r pos">R$ 25,77</td><td class="r neg">−R$ 19,09</td><td class="r"><b>43%</b></td></tr>
+<tr><td><b>Qua · Leve 3, pague 2 (misto)</b></td><td class="r">R$ 51,73</td><td class="r pos">R$ 25,13</td><td class="r neg">−R$ 26,60</td><td class="r"><b>51%</b></td></tr>
+<tr><td><b>Qui · Combo Bacon</b></td><td class="r">R$ 27,58</td><td class="r pos">R$ 16,08</td><td class="r neg">−R$ 11,50</td><td class="r"><b>42%</b></td></tr>
+</table></div>
+<p class="note rv">Segunda e terça a loja está fechada hoje: lá todo pedido é novo. Só falta descontar o custo de abrir o dia (equipe, gás e motoboy).</p>
 </div>
 </section>
 
 <section class="band dark">
 <div class="wrap">
-<p class="tag rv">UPSELL</p>
-<h2 class="rv">Vender mais<br>em cada pedido</h2>
-<p class="sub rv">Meta: +R$ 4 por pedido. Com cerca de 250 pedidos por mês, são R$ 1 mil a mais, sem precisar de cliente novo.</p>
+<p class="tag rv">UPSELL COM UM CLIQUE</p>
+<h2 class="rv">Turbine seu lanche 🔥</h2>
+<p class="sub rv">Igual ao da Burger FC: um grupo opcional em todo lanche, com um toque o cliente leva a bebida ou o combo.</p>
 <div class="ops">
-<div class="op hl rv"><p class="d">Em todo lanche</p><p class="n">+R$ 14,90</p><h3>Transforme em combo</h3><p>Porção Paulista + Coca lata junto com o lanche.</p></div>
-<div class="op rv"><p class="d">Bebida</p><p class="n">+R$ 5</p><h3>Lata vira Coca 1L</h3><p>Para quem pede para dois ou mais.</p></div>
-<div class="op rv"><p class="d">Porção</p><p class="n">R$ 24,90</p><h3>Brasileirão junto</h3><p>A porção de maior lucro, com preço de acompanhamento.</p></div>
-<div class="op rv"><p class="d">Molhos</p><p class="n">R$ 4</p><h3>Molho extra</h3><p>Verde e maionese grill defumada no fim do pedido.</p></div>
+<div class="op rv"><p class="d">Em todo lanche</p><p class="n">R$ 7</p><h3>+ Coca lata</h3><p>A bebida com um clique.</p><span class="sm">Sobra no caixa R$ 2,95</span></div>
+<div class="op hl rv"><p class="d">Em todo lanche · 24% off</p><p class="n">R$ 12,90</p><p class="de">de R$ 17</p><h3>+ Paulista e Coca lata</h3><p>Vira combo com um clique.</p><span class="sm">Sobra no caixa R$ 4,18</span></div>
+<div class="op rv"><p class="d">Em todo lanche</p><p class="n">R$ 13</p><h3>+ Coca 1L</h3><p>Para quem pede para mais de um.</p><span class="sm">Sobra no caixa R$ 5,85</span></div>
+<div class="op rv"><p class="d">Turbine pra dois · 23% off</p><p class="n">R$ 32,90</p><p class="de">de R$ 43</p><h3>+ Brasileirão e Coca 1L</h3><p>No Casal e na Dupla de Ataque.</p><span class="sm">Sobra no caixa R$ 10,75</span></div>
 </div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<p class="tag rv">ESTIMATIVA</p>
+<h2 class="rv">O ganho grande vem<br>do cliente que volta</h2>
+<p class="sub rv">Novembro: R$ 23,7 mil de faturamento, 51% de margem de contribuição e R$ 9.500 de custo fixo. Lucro perto de R$ 2,6 mil.</p>
+<div class="kp">
+<div class="k rv"><div class="n">+R$ 165</div><p>por mês com quarta e quinta: 4 pedidos novos e 2 que migram por dia, já tirando cerca de R$ 215 de tráfego</p></div>
+<div class="k hl rv"><div class="n">R$ 49</div><p>fica no caixa a cada pedido médio de R$ 95,80 no fim de semana, a preço cheio</p></div>
+<div class="k rv"><div class="n">+R$ 570</div><p>por mês se a promo trouxer 35 clientes novos e 1 em cada 3 voltar uma vez</p></div>
+</div>
+<p class="pill rv">meta toda semana: % de pedidos novos na promo e quantos voltam no fim de semana</p>
 </div>
 </section>
 
@@ -265,15 +314,16 @@ footer b{color:#F4EEE2}
 <p class="tag rv">FASE 1 × FASE 2</p>
 <h2 class="rv">O plano está montado.<br>Agora é entrar em campo.</h2>
 <div class="ph">
-<div class="pc rv"><span class="s">feito</span><h3>Fase 1</h3><ul><li>Reunião de diagnóstico com a loja</li><li>Raio-x de vendas por produto</li><li>Lucro de cada lanche no Audens Finance</li><li>4 combos e 4 ofertas da semana calculados</li><li>Proposta de upsell</li></ul></div>
-<div class="pc nx rv"><span class="s">próxima</span><h3>Fase 2</h3><ul><li>Corrigir o preço dos 4 lanches no prejuízo</li><li>Subir combos e upsell no cardápio</li><li>Ligar as ofertas de quarta e quinta</li><li>Natal e Ano-Novo com o Combo Galera em destaque</li><li>Acompanhar pedidos por dia e clientes novos toda semana</li></ul></div>
+<div class="pc rv"><span class="s">feito</span><h3>Fase 1</h3><ul><li>Reunião de diagnóstico com a loja</li><li>Raio-x de vendas por produto</li><li>Lucro de cada lanche no Audens Finance</li><li>4 combos e 4 ofertas da semana calculados</li><li>Upsell com um clique desenhado</li></ul></div>
+<div class="pc nx rv"><span class="s">próxima</span><h3>Fase 2</h3><ul><li>Ajustar o preço dos 4 itens no prejuízo</li><li>Subir combos e "Turbine seu lanche" no cardápio</li><li>Ligar as ofertas de quarta e quinta, com tráfego de R$ 25 por dia</li><li>Natal e Ano-Novo com o Combo Galera em destaque</li><li>Medir toda semana: pedidos novos na promo e quem volta</li></ul></div>
 </div>
 </div>
 </section>
 
 <section class="band" style="padding-block:24px 56px">
-<div class="note-box rv"><b>De onde vêm os números.</b> Vendas por produto do Cardápio Web da loja, de 10/11 a 10/12/2026. Custos, margens e lucro de cada item, dos combos e das ofertas: Audens Finance da loja, com o custo fixo dividido entre os produtos. Faturamento, pedidos e clientes novos: Cardápio Web, comparando sempre os mesmos dias de cada mês. Custo fixo de R$ 9.510 por mês: Audens Finance.</div>
+<div class="note-box rv"><b>De onde vêm os números.</b> Vendas, pedidos e clientes novos: Cardápio Web da loja, comparando sempre os mesmos dias de cada mês. Custo de cada produto, lucro, custo fixo de R$ 9.500 e margem de contribuição de 51%: Audens Finance da loja, consultado em 11/12/2026. Estimativas são hipóteses para acompanhar, não promessa de resultado.</div>
 </section>
+
 
 <section class="band dark end">
 <div class="wrap">
