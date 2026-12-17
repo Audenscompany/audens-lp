@@ -91,6 +91,7 @@ h1 svg{width:22px;height:22px}
 .tx .tag{display:inline-block;margin-top:0;font-family:var(--cond);font-weight:800;font-size:11px;letter-spacing:.1em;text-transform:uppercase;border-radius:5px;padding:2px 6px;margin-left:6px;vertical-align:2px;background:rgba(58,208,126,.15);color:var(--green)}
 /* destaque Black */
 .bf{position:relative;overflow:hidden;display:block;border-radius:20px;padding:18px 18px 16px;background:linear-gradient(135deg,#2a0709,#140409 55%,#1b0b2c);border:1px solid rgba(255,74,78,.55);box-shadow:0 14px 40px rgba(229,36,43,.22)}
+.bf[hidden]{display:none!important}
 .bf::before{content:"";position:absolute;inset:-40% -20% auto auto;width:240px;height:240px;background:radial-gradient(closest-side,rgba(255,74,78,.35),transparent);pointer-events:none}
 .bf .top{display:flex;justify-content:space-between;align-items:center;gap:10px;position:relative}
 .bf .pill{font-family:var(--cond);font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;background:var(--red);color:#fff;border-radius:6px;padding:4px 9px}
@@ -142,6 +143,12 @@ footer a{color:#8d83a3;text-decoration:underline}
     <p>Feche o plano semestral da assessoria e leve também 6 meses de Audens Finance e AudensFOOD. Até 31/12.</p>
     <span class="go">Quero meu presente <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
   </a>
+  <a class="bf" id="bf2" href="/lp/2027/?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=2027-preco-2026" data-l="2027" hidden>
+    <div class="top"><span class="pill">2027 com preço de 2026</span><span class="cd" id="cd2">Até 31/01</span></div>
+    <h2>Comece 2027 pagando<br><em>o preço de 2026</em></h2>
+    <p>Plano semestral da assessoria com 1 mês de presente, mais 6 meses de Audens Finance e AudensFOOD. Até 31/01.</p>
+    <span class="go">Quero o preço de 2026 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+  </a>
 
   <p class="lbl">Para o seu delivery</p>
   <div class="list">
@@ -185,6 +192,11 @@ footer a{color:#8d83a3;text-decoration:underline}
   if(Date.now()<FIM){bf.hidden=false;
     var d=Math.ceil((FIM-Date.now())/86400000),cd=document.getElementById('cd');
     cd.textContent=d<=1?'Último dia!':(d<=7?'Faltam '+d+' dias':'Até 31/12');}
+  // janeiro: entra sozinho o card "2027 com preço de 2026" (de 01/01 até 31/01)
+  var FIM2=Date.parse('2027-02-01T00:00:00-03:00'),bf2=document.getElementById('bf2');
+  if(Date.now()>=FIM&&Date.now()<FIM2){bf2.hidden=false;
+    var d2=Math.ceil((FIM2-Date.now())/86400000),cd2=document.getElementById('cd2');
+    cd2.textContent=d2<=1?'Último dia!':(d2<=7?'Faltam '+d2+' dias':'Até 31/01');}
   document.querySelectorAll('a[data-l]').forEach(function(a){a.addEventListener('click',function(){pushEvent('bio_click',{destino:a.getAttribute('data-l')});});});
 })();
 </script>
