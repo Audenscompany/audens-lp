@@ -1,0 +1,34 @@
+[
+ {
+  "slug": "2027",
+  "id": "geral",
+  "nome": "Campanha 2027 (sem dor)",
+  "titulo": "2027 com preço de 2026 · Audens Company",
+  "h1": "Inicie 2027 com planejamento e estrutura pra <span class=\"hl-r\">bater recordes de vendas.</span>",
+  "sub": "A assessoria de quem fatura <b>+R$500 mil/mês</b> no próprio delivery."
+ },
+ {
+  "slug": "nao-sobra-dinheiro",
+  "id": "vende-nao-sobra",
+  "nome": "Vende muito e não sobra dinheiro",
+  "titulo": "Seu delivery vende e não sobra? · Audens Company",
+  "h1": "Seu delivery vende muito e <span class=\"hl-r\">no fim do mês não sobra dinheiro?</span>",
+  "sub": "O problema não é vender pouco. É o preço montado sem conta, a promoção sem margem e o pedido que não deixa lucro. A gente arruma isso do jeito que faz nas nossas próprias lojas."
+ },
+ {
+  "slug": "refem-do-ifood",
+  "id": "dependente-marketplace",
+  "nome": "Dependente do iFood",
+  "titulo": "Refém do iFood? · Audens Company",
+  "h1": "Se o iFood mudar a regra amanhã, <span class=\"hl-r\">quantos clientes continuam pedindo direto com você?</span>",
+  "sub": "Seu cliente pede 4 vezes no mês pelo aplicativo e você nem sabe o nome dele. A gente monta o seu canal próprio pra ele pedir direto, com o cardápio e o tráfego trabalhando juntos."
+ },
+ {
+  "slug": "faturamento-parado",
+  "id": "estagnado",
+  "nome": "Faturamento parado no mesmo número",
+  "titulo": "Faturamento parado? · Audens Company",
+  "h1": "Anos de loja e o faturamento <span class=\"hl-r\">parado no mesmo número?</span>",
+  "sub": "A torneira de cliente novo está fechada. A gente abre com tráfego de venda pra quem está na sua área de entrega e faz o cliente voltar a pedir."
+ }
+]
