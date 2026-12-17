@@ -687,7 +687,7 @@ footer img{height:56px;width:auto;margin:0 auto 10px}
   var UTMS={source:utm('utm_source'),medium:utm('utm_medium'),campaign:utm('utm_campaign'),content:utm('utm_content'),term:utm('utm_term')};
   function device(){return /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent)?'mobile':'desktop';}
   var queue=[],timer=null;
-  function flush(beacon){if(timer){clearTimeout(timer);timer=null;}if(!queue.length)return;var batch=queue.splice(0,queue.length);var payload=JSON.stringify({sid:sid,page:location.pathname,device:device(),ref:(document.referrer||''),utms:UTMS,variante:'lp-black',events:batch});try{if(beacon&&navigator.sendBeacon){navigator.sendBeacon(TRACK_URL,new Blob([payload],{type:'text/plain'}));}else{fetch(TRACK_URL,{method:'POST',mode:'cors',keepalive:true,headers:{'Content-Type':'application/json'},body:payload}).catch(function(){});}}catch(e){}}
+  function flush(beacon){if(timer){clearTimeout(timer);timer=null;}if(!queue.length)return;var batch=queue.splice(0,queue.length);var payload=JSON.stringify({sid:sid,page:location.pathname,device:device(),ref:(document.referrer||''),utms:UTMS,variante:'lp-nao-sobra-dinheiro',events:batch});try{if(beacon&&navigator.sendBeacon){navigator.sendBeacon(TRACK_URL,new Blob([payload],{type:'text/plain'}));}else{fetch(TRACK_URL,{method:'POST',mode:'cors',keepalive:true,headers:{'Content-Type':'application/json'},body:payload}).catch(function(){});}}catch(e){}}
   function enqueue(name,params){queue.push({e:name,p:params||{},t:Date.now()});if(name==='lead_submit'||name==='qualified_lead'||name==='icp_lead'){flush();return;}if(!timer)timer=setTimeout(flush,4000);}
   addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush(true);});
   addEventListener('pagehide',function(){flush(true);});
@@ -825,5 +825,6 @@ function cleanInsta(v){v=String(v||'').trim().replace(/^(https?:\/\/)?(www\.)?in
  });
 })();
 </script>
+<script src="/js/lia.js" defer></script>
 </body>
 </html>

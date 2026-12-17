@@ -4,7 +4,8 @@ Decidido pelo Lucas em 17/12/2026.
 
 ## Estrutura
 - **Modelo:** `lp/modelo.html` = estrutura da LP da Black Friday (/black/). Não mexer na estrutura sem o Lucas pedir.
-- **O que muda por página:** a headline (h1), o texto de apoio (sub) e o **bloco da dor** (sintomas, culpa, como a gente resolve em 4 passos, depoimento). Arquivo: `lp/dores.json`.
+- **Topo das páginas de dor fala SÓ da dor** (decisão do Lucas, 17/12): 2 parágrafos (a cena que o dono vive; tira a culpa dele e diz que a gente sabe o caminho) e 3 itens ✓ da dor. A condição do mês aparece só no selo grande acima da headline ("2027 · preço de 2026") e na seção da oferta mais abaixo. Só a página da campanha (/lp/2027/) fala da condição no topo.
+- **O que muda por página:** a headline (h1), o texto de apoio (sub), os 3 itens ✓ e o **bloco da dor** (sintomas, culpa, como a gente resolve em 4 passos, depoimento). Arquivo: `lp/dores.json`.
 - **O que muda por mês:** a condição do mês (faixas que passam, selo, prazo, contagem, destaque da oferta, bônus, FAQ da condição, barra fixa, textos do formulário). Arquivo: `lp/ofertas/AAAA-MM.json` + nome em `lp/oferta-atual.txt`.
 - **Gerar:** `python3 lp/gerar.py` cria `lp/<slug>/index.html` pra cada dor. Endereço: https://assessoriaaudens.com.br/lp/<slug>/
 
@@ -35,6 +36,12 @@ Decidido pelo Lucas em 17/12/2026.
 6. **Como resolve em 4 passos** que o dono consiga imaginar, só com o que a assessoria entrega de fato (tráfego Meta Ads, criativos todo mês, 1 otimização de cardápio, retenção, relatório de métricas, suporte WhatsApp; na condição do mês: Audens Finance e AudensFOOD).
 7. **Prova:** depoimento em vídeo do cliente que viveu essa dor (YouTube, toca na página) ou case com número. Objeção vira página própria (ex.: Perto do Fogo quebra "assessoria não dá certo").
 8. **CTA do bloco** no tom da dor ("QUERO VER O DINHEIRO SOBRAR").
+
+## Acompanhamento (Lia, Gerente de Conversão)
+- **Todas as páginas do site** carregam `/js/lia.js` (menos os painéis internos): visita, rolagem, cada seção vista, formulário começado, erro de campo e envio do lead pro CRM. Página nova tem que ter `<script src="/js/lia.js" defer></script>` antes do `</body>`.
+- Cada visita grava em analytics/sessions: página, celular/computador, até onde rolou, seções vistas (topo, dor, oferta, entregaveis, presentes, roi, acCases, faq, final), se começou o formulário, se deu erro e se enviou.
+- A Lia cruza isso com os leads do CRM por LP (aparecem como "Dor: <slug>") e manda: todo dia que tiver 20+ visitas, e toda segunda o resumo da semana, com alertas (visita sem envio, erro no formulário, pouca gente chegando no bloco da dor).
+- Ela sugere; o Lucas aprova; copy nova vem do Ícaro.
 
 ## Regras
 - Sem travessão na copy. Nada de política. Nunca citar nome/cidade/faturamento de lead de call.
