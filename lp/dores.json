@@ -222,5 +222,59 @@
    "Relatório com quanto investiu e quanto voltou em vendas",
    "Tráfego, criativos, cardápio e preço num plano só"
   ]
+ },
+ {
+  "bloco": {
+   "como_eyb": "Como a gente resolve",
+   "como_h2": "Mais pedido <em>do jeito certo</em>, com cliente que volta.",
+   "cta": "QUERO VENDER E VER SOBRAR",
+   "culpa": "A culpa não é sua. É o <b>app que fica com a margem e com o seu cliente</b>, o <b>anúncio solto que não chega em quem pede de verdade</b> e o <b>cardápio que não foi feito pra vender</b>.",
+   "depoimento": {
+    "ctx": "Aperte o play e ouça do próprio dono como foi.",
+    "frase": "De 37 mil pra mais de 90 mil!",
+    "nome": "Gerrá",
+    "quem": "Gerrá Burguer, Belo Horizonte",
+    "yt": "VIe9rIrLkEs"
+   },
+   "eyb": "Talvez seja você",
+   "h2": "Trabalhar o mês inteiro e ver pouco sobrar <em>não é normal, só é comum.</em>",
+   "passos": [
+    {
+     "p": "A gente olha o seu cardápio e faz uma otimização: o que vai em destaque, como os combos aparecem e o que mais vale vender. Quem vende é o cardápio.",
+     "t": "Cardápio otimizado"
+    },
+    {
+     "p": "Anúncio direcionado pra quem mora na sua área de entrega, pra levar o cliente a pedir direto com você.",
+     "t": "Tráfego no Meta Ads"
+    },
+    {
+     "p": "Todo mês você recebe criativos novos pra manter o anúncio vendendo, sem precisar parar o que está fazendo na cozinha.",
+     "t": "Criativos todo mês"
+    },
+    {
+     "p": "Ações pro cliente voltar a pedir e um relatório de métricas pra você acompanhar o que está acontecendo. Qualquer dúvida, o suporte responde no WhatsApp.",
+     "t": "Retenção e relatório"
+    }
+   ],
+   "sintomas": [
+    "A cozinha vive cheia, mas o dinheiro some antes do fim do mês.",
+    "Você paga fornecedor e funcionário e o seu pró-labore fica pro final.",
+    "Metade dos pedidos vem do aplicativo e você já não sabe quanto fica com você.",
+    "Faz promoção pra encher a casa e o caixa continua do mesmo tamanho.",
+    "O cliente pede, some, e você não sabe quem ele é pra chamar de volta.",
+    "Você investe em anúncio, vem movimento, mas o lucro não acompanha."
+   ]
+  },
+  "checks": [
+   "Venda que deixa dinheiro, não só pedido",
+   "Cardápio pensado pra vender o que compensa",
+   "Feita por quem tem delivery de verdade"
+  ],
+  "h1": "Você vende o mês inteiro e <span class=\"hl-r\">no fim sobra pouco pra você?</span>",
+  "id": "vende-sobra-pouco",
+  "nome": "Vende muito e sobra pouco",
+  "slug": "vende-muito-sobra-pouco",
+  "sub": "Sexta à noite, a cozinha lotada, o motoboy saindo sem parar. Aí o mês fecha, você abre o extrato e o que sobrou não parece o de quem trabalhou tanto. Às vezes ainda tira dinheiro do bolso pra fechar a conta.<br><br>Isso não é falta de esforço, e a culpa não é sua. A gente já viveu isso nas nossas próprias lojas, a Burguer FC e a Pizza FC, e sabe o caminho pra sair dessa.",
+  "titulo": "Vende muito e sobra pouco no delivery? · Audens Company"
  }
 ]
