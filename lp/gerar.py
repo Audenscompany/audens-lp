@@ -8,6 +8,25 @@ mes = open(os.path.join(B,'oferta-atual.txt')).read().strip()
 of = json.load(open(os.path.join(B,'ofertas',mes+'.json'),encoding='utf-8'))
 dores = json.load(open(os.path.join(B,'dores.json'),encoding='utf-8'))
 modelo = open(os.path.join(B,'modelo.html'),encoding='utf-8').read()
+def secao_dor(d):
+    x = d.get('bloco')
+    if not x: return ''
+    h = '<!-- DOR -->\n<section class="sec dor" id="dor">\n  <div class="wrap">\n'
+    h += '    <p class="eyb">'+x['eyb']+'</p>\n    <h2 class="h2">'+x['h2']+'</h2>\n'
+    if x.get('lead'): h += '    <p class="lead">'+x['lead']+'</p>\n'
+    h += '    <ul class="dor-sint">'+''.join('<li>'+t+'</li>' for t in x['sintomas'])+'</ul>\n'
+    if x.get('culpa'): h += '    <p class="dor-culpa">'+x['culpa']+'</p>\n'
+    h += '    <p class="eyb" style="margin-top:48px">'+x['como_eyb']+'</p>\n    <h2 class="h2">'+x['como_h2']+'</h2>\n'
+    h += '    <div class="dor-passos">'+''.join('<div class="dor-passo"><div class="n">0'+str(i+1)+'</div><h3>'+p_['t']+'</h3><p>'+p_['p']+'</p></div>' for i,p_ in enumerate(x['passos']))+'</div>\n'
+    dp = x.get('depoimento')
+    if dp and not dp.get('yt'):
+        h += '    <div class="dor-dep sem-vid"><div><blockquote>“'+dp['frase']+'”</blockquote><p class="quem"><b>'+dp['nome']+'</b> · '+dp['quem']+'</p>'+('<p class="ctx">'+dp['ctx']+'</p>' if dp.get('ctx') else '')+'</div></div>\n'
+    elif dp:
+        h += ('    <div class="dor-dep"><button type="button" class="dor-vid" data-yt="'+dp['yt']+'" aria-label="Assistir o depoimento de '+dp['nome']+'">'
+              '<img src="https://i.ytimg.com/vi/'+dp['yt']+'/hqdefault.jpg" alt="" loading="lazy"><span><i><svg width="26" height="26" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#fff"/></svg></i></span></button>'
+              '<div><blockquote>“'+dp['frase']+'”</blockquote><p class="quem"><b>'+dp['nome']+'</b> · '+dp['quem']+'</p>'+('<p class="ctx">'+dp['ctx']+'</p>' if dp.get('ctx') else '')+'</div></div>\n')
+    h += '    <a class="btn inline" href="#form" style="margin-top:28px" data-cta="dor">'+x.get('cta','{{CTA_FORM}}')+'</a>\n  </div>\n</section>'
+    return h
 def js(v): return str(v).replace('\\','\\\\').replace("'","\\'")
 for d in dores:
     v = {k:val for k,val in of.items() if not k.startswith('_')}
@@ -15,6 +34,7 @@ for d in dores:
               'SUB':d['sub']+' '+of['SUB_OFERTA'],'TITULO':d['titulo'],
               'DESCRICAO':re.sub('<[^>]+>','',d['sub']+' '+of['SUB_OFERTA']).replace('"','')[:300],
               'DESAFIO':js(of['DESAFIO']+' · dor: '+d['nome'])})
+    v['SECAO_DOR'] = secao_dor(d)
     v['FAIXAS_VERMELHAS'] = json.dumps(of['FAIXAS_VERMELHAS'],ensure_ascii=False)
     v['FAIXAS_BRANCAS'] = json.dumps(of['FAIXAS_BRANCAS'],ensure_ascii=False)
     h = modelo
