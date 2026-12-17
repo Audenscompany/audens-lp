@@ -136,16 +136,16 @@ footer a{color:#8d83a3;text-decoration:underline}
     <div><b>+10x</b><span>de retorno médio entre os clientes</span></div>
   </div>
 
-  <a class="bf" id="bf" href="/black/?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=black-2026" data-l="black" hidden>
-    <div class="top"><span class="pill">Black Friday</span><span class="cd" id="cd">Só até 30/11</span></div>
-    <h2>Assessoria com <em>50% off</em><br>durante 6 meses</h2>
-    <p>Tráfego, criativos, cardápio e precificação com o time da Audens, pagando metade no plano semestral.</p>
-    <span class="go">Quero os 50% <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+  <a class="bf" id="bf" href="/natal/?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=natal-2026" data-l="natal" hidden>
+    <div class="top"><span class="pill">Natal Audens</span><span class="cd" id="cd">Até 31/12</span></div>
+    <h2>Ganhe <em>1 mês de assessoria</em><br>de presente</h2>
+    <p>Feche o plano semestral da assessoria e leve também 6 meses de Audens Finance e AudensFOOD. Até 31/12.</p>
+    <span class="go">Quero meu presente <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
   </a>
 
   <p class="lbl">Para o seu delivery</p>
   <div class="list">
-    <a class="lk ass" href="/black/?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=perfil" data-l="assessoria">
+    <a class="lk ass" href="/lp/vende-muito-sobra-pouco/?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=perfil" data-l="assessoria">
       <span class="ic ass"><img src="/images/logo-mark.webp" alt="" width="360" height="163"></span>
       <span class="tx"><b>Assessoria de marketing</b><span>Tráfego pago, criativos e cardápio feitos por quem tem delivery</span></span>
       <span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
@@ -158,11 +158,6 @@ footer a{color:#8d83a3;text-decoration:underline}
     <a class="lk club" href="https://www.audensclub.com.br/?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=perfil" data-l="club" rel="noopener">
       <span class="ic brand"><img src="club.svg" alt="" width="48" height="48"></span>
       <span class="tx"><b>Audens <em>Club</em></b><span>Comunidade de donos de delivery, com aulas e cursos pra crescer</span></span>
-      <span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
-    </a>
-    <a class="lk rx" href="/raio-x/?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=perfil" data-l="raio-x">
-      <span class="ic brand"><img src="raiox.svg" alt="" width="48" height="48"></span>
-      <span class="tx"><b>Raio-X do Delivery <span class="tag">Grátis</span></b><span>Descubra a nota do seu delivery no seu bairro em 30 segundos</span></span>
       <span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
     </a>
   </div>
@@ -186,10 +181,10 @@ footer a{color:#8d83a3;text-decoration:underline}
 </main>
 <script>
 (function(){
-  var FIM=Date.parse('2026-12-01T00:00:00-03:00'),bf=document.getElementById('bf');
+  var FIM=Date.parse('2027-01-01T00:00:00-03:00'),bf=document.getElementById('bf');
   if(Date.now()<FIM){bf.hidden=false;
     var d=Math.ceil((FIM-Date.now())/86400000),cd=document.getElementById('cd');
-    cd.textContent=d<=1?'Último dia!':(d<=7?'Faltam '+d+' dias':'Só até 30/11');}
+    cd.textContent=d<=1?'Último dia!':(d<=7?'Faltam '+d+' dias':'Até 31/12');}
   document.querySelectorAll('a[data-l]').forEach(function(a){a.addEventListener('click',function(){pushEvent('bio_click',{destino:a.getAttribute('data-l')});});});
 })();
 </script>
