@@ -31,8 +31,8 @@ def js(v): return str(v).replace('\\','\\\\').replace("'","\\'")
 for d in dores:
     v = {k:val for k,val in of.items() if not k.startswith('_')}
     v.update({'SLUG':d['slug'],'DOR_ID':js(d['id']),'DOR_NOME':js(d['nome']),'H1':d['h1'],
-              'SUB':d['sub']+' '+of['SUB_OFERTA'],'TITULO':d['titulo'],
-              'DESCRICAO':re.sub('<[^>]+>','',d['sub']+' '+of['SUB_OFERTA']).replace('"','')[:300],
+              'SUB':d['sub']+((' '+of['SUB_OFERTA']) if d.get('com_oferta') else ''),'CHECKS':''.join('<li>'+c+'</li>' for c in d['checks']) if d.get('checks') else of['CHECKS'],'TITULO':d['titulo'],
+              'DESCRICAO':re.sub('<[^>]+>',' ',d['sub']).replace('"','')[:300],
               'DESAFIO':js(of['DESAFIO']+' · dor: '+d['nome'])})
     v['SECAO_DOR'] = secao_dor(d)
     v['FAIXAS_VERMELHAS'] = json.dumps(of['FAIXAS_VERMELHAS'],ensure_ascii=False)

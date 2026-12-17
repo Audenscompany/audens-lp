@@ -5,7 +5,8 @@
   "nome": "Campanha 2027 (sem dor)",
   "titulo": "2027 com preço de 2026 · Audens Company",
   "h1": "Inicie 2027 com planejamento e estrutura pra <span class=\"hl-r\">bater recordes de vendas.</span>",
-  "sub": "A assessoria de quem fatura <b>+R$500 mil/mês</b> no próprio delivery."
+  "sub": "A assessoria de quem fatura <b>+R$500 mil/mês</b> no próprio delivery.",
+  "com_oferta": true
  },
  {
   "slug": "nao-sobra-dinheiro",
@@ -13,7 +14,7 @@
   "nome": "Vende muito e não sobra dinheiro",
   "titulo": "Seu delivery vende e não sobra? · Audens Company",
   "h1": "Seu delivery vende muito e <span class=\"hl-r\">no fim do mês não sobra dinheiro?</span>",
-  "sub": "Fatura bem, a cozinha não para, e no fim do mês você olha a conta e não entende pra onde foi o dinheiro. A gente resolve isso do mesmo jeito que resolveu nas nossas próprias lojas.",
+  "sub": "Você vende, a cozinha não para, o motoboy não para. E no fim do mês a conta não fecha: o fornecedor leva uma parte, a taxa do aplicativo leva outra e a promoção que encheu a casa levou a margem. Sobra trabalho. Dinheiro, não.<br><br>Isso não é falta de esforço. É preço montado sem conta e venda sem estratégia. A gente já passou por isso nas nossas próprias lojas e sabe o caminho de volta.",
   "bloco": {
    "eyb": "Talvez seja você",
    "h2": "Vender muito e não ver o dinheiro <em>é mais comum do que parece.</em>",
@@ -54,7 +55,12 @@
     "ctx": "Aperte o play e ouça do próprio dono como foi."
    },
    "cta": "QUERO VER O DINHEIRO SOBRAR"
-  }
+  },
+  "checks": [
+   "Preço montado com conta, produto por produto",
+   "Promoção que traz cliente sem queimar a margem",
+   "Feita por donos de hamburgueria e pizzaria"
+  ]
  },
  {
   "slug": "refem-do-ifood",
@@ -62,7 +68,7 @@
   "nome": "Dependente do iFood",
   "titulo": "Refém do iFood? · Audens Company",
   "h1": "Se o iFood mudar a regra amanhã, <span class=\"hl-r\">quantos clientes continuam pedindo direto com você?</span>",
-  "sub": "O aplicativo traz pedido, mas o cliente fica com ele. A gente monta o seu canal próprio pra esse cliente pedir direto com você, do jeito que fazemos no Burguer FC e na Pizza FC.",
+  "sub": "Você paga a taxa em cada pedido, segue a regra que o aplicativo inventa e o cliente que pede toda semana nem sabe o seu nome. Se amanhã a taxa sobe ou o aplicativo esconde a sua loja, o faturamento cai junto e você não tem pra quem ligar.<br><br>O aplicativo é um canal, não pode ser o seu negócio inteiro. A gente monta o seu canal próprio pra esse cliente pedir direto com você, como fizemos no Burguer FC e na Pizza FC.",
   "bloco": {
    "eyb": "Talvez seja você",
    "h2": "O aplicativo traz pedido. <em>Mas o cliente não é seu.</em>",
@@ -103,7 +109,12 @@
     "ctx": "Aperte o play e ouça dos donos como foi."
    },
    "cta": "QUERO MEU CLIENTE PEDINDO DIRETO"
-  }
+  },
+  "checks": [
+   "Cardápio próprio que vende de verdade",
+   "Tráfego pra quem está na sua área de entrega",
+   "Feita por donos de hamburgueria e pizzaria"
+  ]
  },
  {
   "slug": "faturamento-parado",
@@ -111,7 +122,7 @@
   "nome": "Faturamento parado no mesmo número",
   "titulo": "Faturamento parado? · Audens Company",
   "h1": "Anos de loja e o faturamento <span class=\"hl-r\">parado no mesmo número?</span>",
-  "sub": "A torneira de cliente novo está fechada. A gente abre com tráfego de venda pra quem está na sua área de entrega e faz o cliente voltar a pedir.",
+  "sub": "Você abre todo dia, faz promoção, posta, impulsiona. E o número no fim do mês é o mesmo de dois, três anos atrás. Os clientes de sempre continuam vindo, mas cliente novo quase não aparece, e quem aparece pede uma vez e some.<br><br>Não é falta de trabalho. A torneira de cliente novo está fechada e ninguém está fazendo o cliente voltar. É exatamente isso que a gente destrava.",
   "bloco": {
    "eyb": "Talvez seja você",
    "h2": "Anos de loja e o número <em>não sai do lugar.</em>",
@@ -151,7 +162,12 @@
     "ctx": "Ajustes em tráfego pago, posicionamento e estrutura de vendas dobraram o faturamento em dois meses."
    },
    "cta": "QUERO SAIR DO MESMO NÚMERO"
-  }
+  },
+  "checks": [
+   "Tráfego de venda pra trazer cliente novo",
+   "Estratégia pra quem pediu uma vez pedir de novo",
+   "Feita por donos de hamburgueria e pizzaria"
+  ]
  },
  {
   "slug": "assessoria-funciona",
@@ -159,7 +175,7 @@
   "nome": "Acha que assessoria não dá certo",
   "titulo": "Acha que assessoria não dá certo? · Audens Company",
   "h1": "Acha que assessoria de marketing <span class=\"hl-r\">não dá certo pra delivery?</span>",
-  "sub": "A gente entende. Muita agência nunca vendeu um hambúrguer, promete número e não mostra relatório. A Audens nasceu dentro de delivery de verdade: o Burguer FC e a Pizza FC.",
+  "sub": "A gente entende a desconfiança. Muito dono de delivery já pagou agência que nunca vendeu um hambúrguer na vida: recebeu promessa de faturamento, post bonito e nenhum relatório. No fim, ficou sem resultado e sem saber pra onde foi o dinheiro.<br><br>A Audens nasceu do outro lado do balcão. Antes de ser assessoria, a gente é dono do Burguer FC e da Pizza FC, que saíram de R$24 mil pra mais de R$500 mil por mês. O que a gente faz no seu delivery é o que funciona no nosso, e você acompanha o resultado em número.",
   "bloco": {
    "eyb": "Se você já passou por isso",
    "h2": "Desconfiar de agência <em>é normal.</em>",
@@ -200,6 +216,11 @@
     "ctx": "O Perto do Fogo começou na garagem de casa faturando cerca de R$27 mil por mês. Hoje passa de R$224 mil."
    },
    "cta": "QUERO TIRAR A PROVA"
-  }
+  },
+  "checks": [
+   "Feita por donos de hamburgueria e pizzaria",
+   "Relatório com quanto investiu e quanto voltou em vendas",
+   "Tráfego, criativos, cardápio e preço num plano só"
+  ]
  }
 ]
