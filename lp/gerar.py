@@ -35,11 +35,13 @@ for d in dores:
               'DESCRICAO':re.sub('<[^>]+>',' ',d['sub']).replace('"','')[:300],
               'DESAFIO':js(of['DESAFIO']+' · dor: '+d['nome'])})
     v['SECAO_DOR'] = secao_dor(d)
+    if not d.get('com_oferta'): v['SELO'] = ''  # selo grande da condição só na página da campanha (decisão do Lucas 17/12)
     v['FAIXAS_VERMELHAS'] = json.dumps(of['FAIXAS_VERMELHAS'],ensure_ascii=False)
     v['FAIXAS_BRANCAS'] = json.dumps(of['FAIXAS_BRANCAS'],ensure_ascii=False)
     h = modelo
     for _ in range(3):
         h = re.sub(r'\{\{([A-Z0-9_]+)\}\}', lambda m: str(v[m.group(1)]) if m.group(1) in v else m.group(0), h)
+    h = h.replace('<div class="bf-word"></div>', '')
     falta = set(re.findall(r'\{\{([A-Z0-9_]+)\}\}', h))
     if falta: sys.exit('faltou na oferta/dor: '+', '.join(sorted(falta)))
     os.makedirs(os.path.join(B,d['slug']),exist_ok=True)
