@@ -4,7 +4,7 @@ Decidido pelo Lucas em 17/12/2026.
 
 ## Estrutura
 - **Modelo:** `lp/modelo.html` = estrutura da LP da Black Friday (/black/). Não mexer na estrutura sem o Lucas pedir.
-- **Topo das páginas de dor fala SÓ da dor** (decisão do Lucas, 17/12): 2 parágrafos (a cena que o dono vive; tira a culpa dele e diz que a gente sabe o caminho) e 3 itens ✓ da dor. A condição do mês NÃO aparece no topo das páginas de dor (nem no selo grande): fica só nas faixas que passam e na seção da oferta mais abaixo. Só a página da campanha (/lp/2027/) tem o selo grande e fala da condição no topo (decisão do Lucas, 17/12 15h).
+- **Topo das páginas de dor fala SÓ da dor** (decisão do Lucas, 17/12): 2 parágrafos (a cena que o dono vive; tira a culpa dele e diz que a gente sabe o caminho) e 3 itens ✓ da dor. A condição do mês NÃO aparece no topo das páginas de dor (nem no selo grande): fica só nas faixas que passam e na seção da oferta mais abaixo. Só a página da campanha (/lp/2027/) tem o selo grande e fala da condição no topo (decisão do Lucas, 17/12 15h). O formulário das páginas de dor também fala da dor: título e botão vêm do CTA do bloco da dor (ex.: "Quero ver o dinheiro sobrar"); "Garanta o preço de 2026" só na /lp/2027/.
 - **O que muda por página:** a headline (h1), o texto de apoio (sub), os 3 itens ✓ e o **bloco da dor** (sintomas, culpa, como a gente resolve em 4 passos, depoimento). Arquivo: `lp/dores.json`.
 - **O que muda por mês:** a condição do mês (faixas que passam, selo, prazo, contagem, destaque da oferta, bônus, FAQ da condição, barra fixa, textos do formulário). Arquivo: `lp/ofertas/AAAA-MM.json` + nome em `lp/oferta-atual.txt`.
 - **Gerar:** `python3 lp/gerar.py` cria `lp/<slug>/index.html` pra cada dor. Endereço: https://assessoriaaudens.com.br/lp/<slug>/

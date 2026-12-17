@@ -36,6 +36,10 @@ for d in dores:
               'DESAFIO':js(of['DESAFIO']+' · dor: '+d['nome'])})
     v['SECAO_DOR'] = secao_dor(d)
     if not d.get('com_oferta'): v['SELO'] = ''  # selo grande da condição só na página da campanha (decisão do Lucas 17/12)
+    if not d.get('com_oferta') and d.get('bloco'):  # formulário das páginas de dor fala da dor, não do preço
+        cta = d['bloco'].get('cta') or 'QUERO RESOLVER ISSO'
+        v['FORM_TITULO'] = d.get('form_titulo') or (cta[:1] + cta[1:].lower())
+        v['CTA_FORM'] = cta
     v['FAIXAS_VERMELHAS'] = json.dumps(of['FAIXAS_VERMELHAS'],ensure_ascii=False)
     v['FAIXAS_BRANCAS'] = json.dumps(of['FAIXAS_BRANCAS'],ensure_ascii=False)
     h = modelo
